@@ -1,0 +1,16 @@
+{
+  "id": "9a399669d743",
+  "title": "[택스워치 AI 절세 프롬프트]RIA 가입하면 내 세금 얼마나 줄어들까?",
+  "slug": "naver-ai-ria",
+  "source": "naver",
+  "sourceUrl": "https://www.taxwatch.co.kr/article/tax/2026/12/08/0001/naver",
+  "category": "pension-regulation",
+  "priority": 1,
+  "rawSummary": "ISA·연금저축·퇴직연금 거래 내역 ISA, 연금저축, IRP, DC형 퇴직연금 등에서 거래한 해외주식형 ETF 등 법령상 조정 대상 상품의 매수금액과 매도금액을 다음 표에 따라 질문해 줘. 거래 시기(각 결제일 기준)... ",
+  "publishedAt": "2026-12-10T22:00:00.000Z",
+  "collectedAt": "2026-12-11T02:10:53.759Z",
+  "status": "raw",
+  "adminSummary": null,
+  "adminKeyPoints": null,
+  "adminPublishedAt": null
+}
